@@ -1,4 +1,4 @@
-# truss2d
+# 2D Truss Solver (FEM) using Python
 
 2D truss finite element solver in Python. Assembles the stiffness matrix, solves for displacements, computes stress, strain, axial forces and reactions, and visualizes the deformed structure.
 
