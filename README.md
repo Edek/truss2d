@@ -17,7 +17,8 @@
 - numpy>=1.24
 - scipy>=1.10
 - matplotlib>=3.7
- 
+- Python 3.9+ recommended.
+  
 ## Usage
 
 ```python
@@ -108,7 +109,3 @@ truss2d/
 | `strain`       | Axial strain per bar (m,)          |
 | `axial_force`  | Axial force per bar (m,)           |
 | `reactions`    | Full reaction force vector (2n,)   |
-
-## Requirements
-
-See `requirements.txt`. Python 3.9+ recommended.# truss2d
